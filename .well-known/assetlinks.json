@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.mah901.kanilla",
+    "sha256_cert_fingerprints": ["C9:E1:3D:AC:EC:AD:C1:86:A7:FF:BA:4F:63:61:E6:57:22:B9:E0:DB:8F:DD:EC:A4:1E:AC:0B:56:5F:AC:6D:BD"]
+  }
+}]
